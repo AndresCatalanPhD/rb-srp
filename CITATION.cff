@@ -3,8 +3,8 @@ message: "If you use this code, please cite the article and this software archiv
 title: "Routing and basing maritime patrol aircraft for fisheries surveillance around marine protected areas: code and results"
 type: software
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-17"
+version: "1.1.0"
+date-released: "2026-12-09"
 authors:
   - family-names: "Catalán"
     given-names: "Andrés H."

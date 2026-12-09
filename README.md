@@ -22,7 +22,7 @@ requirements.txt                   packages, for a run outside Colab
 CITATION.cff, .zenodo.json         citation and archive metadata
 ```
 
-The notebooks are written for Google Colab; their comments are in Spanish.
+The notebooks are written for Google Colab.
 
 ## Data
 
@@ -42,8 +42,8 @@ All inputs are public, but they are **not redistributed here**: the notebooks do
 Requirements: a Google account with Google Drive, a free Global Fishing Watch API token (https://globalfishingwatch.org/our-apis/), and, optionally, a Gurobi license.
 
 1. **Download the WDPA.** Download the September 2026 release of the WDPA in shapefile format from https://www.protectedplanet.net and put the three zip files in `MyDrive/wdpa/`.
-2. **Notebook 01** (`01_fetch_panel_gfw_wdpa.ipynb`). Open it in Colab (CPU runtime), choose *Run all*, authorize Drive and paste the GFW token when asked. It writes `cells.csv` and `monthly_sparse.parquet` to `MyDrive/acanav_paper1/`.
-3. **Notebook 02** (`02_fetch_daily_sar.ipynb`). *Run all*. It downloads the daily vessel-level effort and the SAR detections to `MyDrive/acanav_paper1/addon/`. It makes several thousand small requests and takes several hours; it can be resumed by running it again.
+2. **Notebook 01** (`01_fetch_panel_gfw_wdpa.ipynb`). Open it in Colab (CPU runtime), choose *Run all*, authorize Drive and paste the GFW token when asked. It writes `cells.csv` and `monthly_sparse.parquet` to `MyDrive/rb_srp/`.
+3. **Notebook 02** (`02_fetch_daily_sar.ipynb`). *Run all*. It downloads the daily vessel-level effort and the SAR detections to `MyDrive/rb_srp/addon/`. It makes several thousand small requests and takes several hours; it can be resumed by running it again.
 4. **Notebook 03** (`03_model_routing_basing.ipynb`). *Run all* on a CPU runtime. The full run takes four to five hours. Every stage caches its results in Drive, so an interrupted session resumes where it stopped. At the end it writes `results_v3/` and downloads `results_v3.zip`, whose contents are those of `results/` in this repository.
 
 `FAST_MODE = True` in the configuration cell of notebook 03 runs a reduced version in about an hour, for testing.
